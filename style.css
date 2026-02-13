@@ -21,9 +21,9 @@ body {
 }
 
 .me-image {
-    width: 40vw;
+    width: 70vw;
     max-width: 500px;
-    min-width: 200px;
+    min-width: 400px;
     height: auto;
     position: fixed;
     opacity: 0;
@@ -232,3 +232,4 @@ body {
 .envelope-image {
     cursor: pointer;
 }
+
